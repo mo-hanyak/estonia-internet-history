@@ -30,10 +30,9 @@ This website was built as a final project for a Web Development module. It cover
 
 ```bash
 # clone the repo
-git clone https://github.com/your-username/estonia-internet-history
+git clone https://github.com/mo-hanyak/estonia-internet-history
 
-# open index.html in your browser
-open index.html
+# then open index.html in your browser
 ```
 
 No build tools or dependencies required — it's fully static.
